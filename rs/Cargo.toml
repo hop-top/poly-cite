@@ -23,3 +23,7 @@ serde_json = "1.0.149"
 url = "2.5.8"
 
 [dev-dependencies]
+
+# Backtraces keep file and line. For a debugger: CARGO_PROFILE_DEV_DEBUG=full
+[profile.dev]
+debug = "line-tables-only"
